@@ -1,0 +1,52 @@
+.shape
+{
+    border: 1px none;
+    width: 79c;
+    height: 400px;
+    padding-top: 75px;
+    padding-left: 100px;
+    background-color: rgba(0, 0, 0, 0.8);
+    color:white;
+}
+.second
+{
+    border: 1px none;
+    width: 300px;
+    height: 300px;
+    margin-left: 250px;
+    margin-top: -150px;
+    color: white;
+}
+.third
+{
+    border: 1px none;
+    width: 300px;
+    height: 300px;
+    margin-left: 500px;
+    margin-top: -300px;
+    color: white;  
+}
+.four
+{
+    border: 1px none;
+    width: 300px;
+    height: 300px;
+    margin-left: 800px;
+    margin-top: -300px;
+    color: white;   
+}
+.button
+{
+    border: 1px none;
+    width: 100px;
+    height: 40px;
+    color: white;   
+    background-color: black;
+    margin-top: -150px;
+    
+}
+.p1
+{
+    color:grey;
+    margin-top: -100px;
+}

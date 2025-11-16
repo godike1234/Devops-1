@@ -1,0 +1,82 @@
+#image
+{
+    position: absolute;
+    top: 2%;
+    left: 1%;
+}
+#button1
+{
+    width:80px;
+    position: absolute;
+    top: 5%;
+    right: 15%;
+    background-color: black;
+    color: white;
+    padding-top: 5PX;
+    padding-bottom: 5px;
+    padding-right: 5px;
+    padding-left: 5px;
+    border: solid 2px white;
+}
+#button2
+{
+    width:80px;
+    position: absolute;
+    top: 5%;
+    right: 7%; 
+    background-color: black;
+    background-color: red;
+    color: white;
+    padding-top: 5PX;
+    padding-bottom: 5px;
+    padding-right: 6px;
+    padding-left: 6px;
+    border: solid 3px rgb(211, 14, 14);
+    border-radius: 5px;
+}
+#id1
+{
+    position: relative;
+    
+    
+}
+#id2
+{
+    background-color: black;
+    position: relative;
+    opacity: 0.8;
+    height: 250px;
+    width: 1270px;
+}
+#div2
+{
+    width:80px;
+    position: relative;
+    top: 5%;
+    right: 7%; 
+}
+#text1
+{
+    padding-bottom: 10px;
+    color:white;
+    padding-left: 100px;
+
+}
+#text2
+{
+
+    color: white;
+    font-size:30px;
+    padding-left: 100px;
+    padding-top: 30px;
+    
+}
+#image2
+{
+    padding-left: 1000px;
+    width:400px;
+    position: absolute;
+    top: 10%;
+    right: 10%;
+    bottom: 20%;
+}

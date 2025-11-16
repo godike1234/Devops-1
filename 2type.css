@@ -1,0 +1,61 @@
+#id1
+{
+    background-image: url("back3.jpg");
+
+    position: relative;
+
+    
+
+    margin: 100px 200px 300px 400px;
+}
+#id2
+{
+    color: white;
+    font-size: 40px;
+    padding-right: 150px;
+    
+    
+}
+#id3
+{
+    background-color: red;
+    color: white;
+    padding-left: 85px;
+    padding-right: 120px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 5px ;
+    font-size: 14px;
+}
+#id4
+{
+    background-color: rgb(48, 46, 46);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius:  5px;
+    padding-right: 25px;
+}
+#id5
+{
+    color:grey;
+    padding-left: -20px;
+}
+#id6
+{
+    background-color:black;
+}
+#id7
+{
+  background-color: black;
+  height: 500px;
+  width: 400px;
+  border-radius: 10px;
+  
+}
+#id8
+{
+    padding-left: 20px;
+}
+img{
+    padding-right: 100px;
+}
